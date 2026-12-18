@@ -1,0 +1,91 @@
+{
+  "name": "react-copy-clip",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A tiny TypeScript copy-to-clipboard hook and button component for React, with built-in \"copied\" state and SSR safety.",
+  "keywords": [
+    "react",
+    "copy",
+    "clipboard",
+    "copy-to-clipboard",
+    "hook",
+    "typescript",
+    "nextjs",
+    "ssr"
+  ],
+  "homepage": "https://github.com/codemythos99/react-copy-clip#readme",
+  "bugs": {
+    "url": "https://github.com/codemythos99/react-copy-clip/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codemythos99/react-copy-clip.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "codemythos99",
+    "email": "anikdocs99@gmail.com"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "react": "^18 || ^19"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.1.16",
+    "@types/react-dom": "19.1.9",
+    "esbuild": "0.27.7",
+    "eslint": "9.39.5",
+    "eslint-config-prettier": "10.2.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "16.5.0",
+    "jsdom": "26.1.0",
+    "prettier": "3.10.3",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0",
+    "vitest": "3.2.7"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "demo": "node demo/server.mjs",
+    "demo:build": "esbuild demo/app.tsx --bundle --minify --format=esm --platform=browser --target=es2020 --jsx=automatic --outfile=demo/app.js",
+    "prepublishOnly": "npm run lint && npm run typecheck && npm run test && npm run build"
+  }
+}

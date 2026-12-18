@@ -1,0 +1,6 @@
+dist/
+demo/app.js
+coverage/
+node_modules/
+.npm-cache/
+package-lock.json
