@@ -5,6 +5,19 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.1] - 2026-12-18
+
+### Added
+
+- Local demo playground with `npm run demo` and `npm run demo:build`. The demo
+  files are for development and are not included in the published npm tarball.
+
+### Fixed
+
+- Repository, homepage, issue tracker, author profile, README clone and
+  contributing links, CI badge, and changelog release link now point to
+  [anikdocs99-tech/REACT-COPY-CLIP](https://github.com/anikdocs99-tech/REACT-COPY-CLIP).
+
 ## [1.0.0] - 2026-12-18
 
 ### Added
@@ -21,4 +34,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   repeated copies, fallback behavior, announcements, and server rendering.
 - ESLint, Prettier, strict TypeScript, GitHub Actions CI, and package metadata.
 
-[1.0.0]: https://github.com/codemythos99/react-copy-clip/releases/tag/v1.0.0
+[1.0.1]: https://github.com/anikdocs99-tech/REACT-COPY-CLIP/releases/tag/v1.0.1
+[1.0.0]: https://github.com/anikdocs99-tech/REACT-COPY-CLIP/releases/tag/v1.0.0

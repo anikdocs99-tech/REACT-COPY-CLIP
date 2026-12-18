@@ -1,6 +1,6 @@
 {
   "name": "react-copy-clip",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "A tiny TypeScript copy-to-clipboard hook and button component for React, with built-in \"copied\" state and SSR safety.",
   "keywords": [
@@ -13,18 +13,19 @@
     "nextjs",
     "ssr"
   ],
-  "homepage": "https://github.com/codemythos99/react-copy-clip#readme",
+  "homepage": "https://github.com/anikdocs99-tech/REACT-COPY-CLIP#readme",
   "bugs": {
-    "url": "https://github.com/codemythos99/react-copy-clip/issues"
+    "url": "https://github.com/anikdocs99-tech/REACT-COPY-CLIP/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/codemythos99/react-copy-clip.git"
+    "url": "git+https://github.com/anikdocs99-tech/REACT-COPY-CLIP.git"
   },
   "license": "MIT",
   "author": {
     "name": "codemythos99",
-    "email": "anikdocs99@gmail.com"
+    "email": "anikdocs99@gmail.com",
+    "url": "https://github.com/anikdocs99-tech"
   },
   "sideEffects": false,
   "main": "./dist/index.cjs",

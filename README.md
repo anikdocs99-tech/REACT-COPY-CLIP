@@ -7,7 +7,7 @@
 [![npm downloads](https://img.shields.io/npm/dm/react-copy-clip.svg)](https://www.npmjs.com/package/react-copy-clip)
 [![types](https://img.shields.io/npm/types/react-copy-clip.svg)](https://www.npmjs.com/package/react-copy-clip)
 [![license](https://img.shields.io/npm/l/react-copy-clip.svg)](./LICENSE)
-[![CI](https://github.com/codemythos99/react-copy-clip/actions/workflows/ci.yml/badge.svg)](https://github.com/codemythos99/react-copy-clip/actions/workflows/ci.yml)
+[![CI](https://github.com/anikdocs99-tech/REACT-COPY-CLIP/actions/workflows/ci.yml/badge.svg)](https://github.com/anikdocs99-tech/REACT-COPY-CLIP/actions/workflows/ci.yml)
 
 ## Why react-copy-clip?
 
@@ -743,13 +743,13 @@ successful copy gets a fresh timeout.
 ## Contributing
 
 Issues and pull requests are welcome at
-[codemythos99/react-copy-clip](https://github.com/codemythos99/react-copy-clip).
+[anikdocs99-tech/REACT-COPY-CLIP](https://github.com/anikdocs99-tech/REACT-COPY-CLIP).
 Please include a failing test for bug fixes and a short rationale for API
 changes.
 
 ```bash
-git clone https://github.com/codemythos99/react-copy-clip.git
-cd react-copy-clip
+git clone https://github.com/anikdocs99-tech/REACT-COPY-CLIP.git
+cd REACT-COPY-CLIP
 npm install
 npm run dev
 ```
