@@ -14,8 +14,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Repository, homepage, issue tracker, author profile, README clone and
-  contributing links, CI badge, and changelog release link now point to
+- Repository, homepage, issue tracker, author profile, copyright holder, README
+  clone and contributing links, CI badge, and changelog release link now
+  consistently use
   [anikdocs99-tech/REACT-COPY-CLIP](https://github.com/anikdocs99-tech/REACT-COPY-CLIP).
 
 ## [1.0.0] - 2026-12-18

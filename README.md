@@ -770,4 +770,4 @@ and tests live alongside the code.
 
 ## License
 
-[MIT](./LICENSE) © codemythos99
+[MIT](./LICENSE) © anikdocs99-tech
