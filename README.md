@@ -9,6 +9,17 @@
 [![license](https://img.shields.io/npm/l/react-copy-clip.svg)](./LICENSE)
 [![CI](https://github.com/anikdocs99-tech/REACT-COPY-CLIP/actions/workflows/ci.yml/badge.svg)](https://github.com/anikdocs99-tech/REACT-COPY-CLIP/actions/workflows/ci.yml)
 
+## Demo
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/anikdocs99-tech/REACT-COPY-CLIP/main/assets/demo.gif"
+    alt="react-copy-clip demo"
+    width="800"
+    style="display: block; max-width: 100%; height: auto; margin: 0 auto;"
+  />
+</p>
+
 ## Why react-copy-clip?
 
 Clipboard access looks simple until browser permissions, secure contexts, legacy
